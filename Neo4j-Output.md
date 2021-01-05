@@ -20,5 +20,6 @@ You can get one node labels from a list of fields or you can use static values (
  
 # Screen shot
 
-The following image describes a transformation reading and loading data in parallel (configurable through parameter COPIES) using the Neo4j Output transform:
+The following image describes a pipeline reading and loading data in parallel (configurable through parameter COPIES) using the Neo4j Output transform:
 
+![image](https://user-images.githubusercontent.com/1724620/103621296-45edb780-4f35-11eb-8283-5ec5be0b5e66.png)
