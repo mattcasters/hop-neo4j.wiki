@@ -11,7 +11,7 @@ You can also call procedures and get the output.
 * Use UNWIND to collect parameter values?  This option collects all the parameters in a map, adds all the row maps together in a list and passes this to the UNWIND statement.  In the example "UNWIND $customers AS customer CREATE (c:Customer { id : customer.id, name : customer.name })" we pick up customer.id and customer.name as parameters.  The "customers" parameter comes from the name of the unwind map.
 * Name of UNWIND values map: the name of the map containing all the rows and values for the UNWIND statement.
 * Parameters: You can pick any Neo4j approved parameter name (without spaces and so on), the field to use and the Neo4j data type to convert to.
-* Returns: this transform can return one or more rows of data. You can specify the return values here.  For every input row you can then have 0, 1 or more output rows.  Since 5.0.6: If you do not specify any return values the output will simply be the same as the input.
+* Returns: this transform can return one or more rows of data. You can specify the return values here.  For every input row you can then have 0, 1 or more output rows.  If you do not specify any return values the output will simply be the same as the input.
 
 # Screenshot
 
