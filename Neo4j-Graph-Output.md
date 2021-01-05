@@ -17,3 +17,4 @@ The algorithm used takes null values for fields mapped to primary properties of 
 
 In this screenshot we see how you can map input fields to a Graph Model
 
+![image](https://user-images.githubusercontent.com/1724620/103622897-9c5bf580-4f37-11eb-8241-c996243c4f6d.png)
