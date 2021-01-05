@@ -1,12 +1,17 @@
 # Accessing connections
 
 Connections can be created and edited using the New and Edit buttons to the right of every connection line on the various Neo4j dialogs:
+
+![image](https://user-images.githubusercontent.com/1724620/103620210-674da400-4f33-11eb-93f7-46668f78c311.png)
+
 They can also be managed with the metadata perspective in the Hop GUI.
 Finally please note that Neo4j Connections are serialized as JSON in the Hop metadata folder under
 
 `metadata/neo4j-connection/`
 
 # The Dialog
+
+![image](https://user-images.githubusercontent.com/1724620/103620271-7f252800-4f33-11eb-91a6-a428c39ebe96.png)
 
 **DON'T PANIC**: most of these options you don't need (...and most likely will never will need).  
 
