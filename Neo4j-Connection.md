@@ -1,6 +1,6 @@
 # Accessing connections
 
-Connections can be created and edited using the New and Edit buttons to the right of every connection line on the various Neo4j dialogs:
+Connections can be created and edited using the logo (click on it to edit) and the drop down menu (arrow down) which you can find on the right of every connection line on the various Neo4j dialogs:
 
 ![image](https://user-images.githubusercontent.com/1724620/103620210-674da400-4f33-11eb-93f7-46668f78c311.png)
 
