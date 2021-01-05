@@ -29,6 +29,19 @@ Finally please note that Neo4j Connections are serialized as JSON in the Hop met
 * Password: the password to use
 * Use encryption? : Unless you generated and configured the correct SSL keys, disable this.  Make sure to check our [v4 upgrade notes](https://github.com/knowbi/knowbi-pentaho-pdi-neo4j-output/wiki/Upgrading-to-Neo4j-server-4.0.0)
 
+## Aura
+
+To connect to an Aura version 4 database we would set the following options:
+* Server or IP address: the provided **....neo4j.io** hostname
+* database name: **neo4j**
+* Bolt port: **7687**
+* Use routing, neo4j:// protocol: **Enabled**
+* Routing policy: **neo4j+s**
+* Username: **neo4j**
+* Password: the provided password
+
+
+
 # The advanced options
 
 ## Connection Liveliness Check Timeout (ms)
