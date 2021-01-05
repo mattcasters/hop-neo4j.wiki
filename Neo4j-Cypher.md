@@ -17,5 +17,6 @@ You can also call procedures and get the output.
 
 In this screenshot we see the Cypher transform deleting rows in batches to allow Neo4j to use smaller transactions.
 
+![image](https://user-images.githubusercontent.com/1724620/103622240-b0ebbe00-4f36-11eb-9467-880bb8621e41.png)
 
 
